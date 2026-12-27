@@ -1,0 +1,10 @@
+@media (max-width: 1279px) {
+  h1, h2, h3, p, strong, span { overflow-wrap: anywhere; }
+  nav a, .sidebar-logout { min-height: 44px; align-items: center; }
+  .banner { height: 110px; object-fit: cover; object-position: left center; }
+  .panel { height: auto; max-height: 370px; }
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+    .banner { height: auto; }
+    .panel { height: 370px; max-height: none; }
+}

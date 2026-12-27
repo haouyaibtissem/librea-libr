@@ -1,0 +1,23 @@
+[
+  {
+    "id": "u1",
+    "name": "Lina B.",
+    "email": "student@itc.com",
+    "password": "student123",
+    "role": "student"
+  },
+  {
+    "id": "a1",
+    "name": "Library Admin",
+    "email": "admin@itc.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": "u1798394532053",
+    "name": "amira",
+    "email": "amira@gmail.com",
+    "password": "amira123",
+    "role": "student"
+  }
+]

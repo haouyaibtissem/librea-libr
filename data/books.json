@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Technology & Computing",
+    "summary": "A practical guide to writing readable, maintainable software and improving the craft of programming.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg",
+    "totalCopies": 4,
+    "availableCopies": 0
+  },
+  {
+    "id": 2,
+    "title": "The Pragmatic Programmer",
+    "author": "David Thomas & Andrew Hunt",
+    "category": "Technology & Computing",
+    "summary": "A classic guide to habits, tools and techniques for thoughtful software development.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780135957059-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  },
+  {
+    "id": 3,
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen et al.",
+    "category": "Science & Technology",
+    "summary": "A comprehensive textbook covering algorithms, data structures and analysis.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780262046305-M.jpg",
+    "totalCopies": 2,
+    "availableCopies": 1
+  },
+  {
+    "id": 4,
+    "title": "The Art of Doing Science and Engineering",
+    "author": "Richard Hamming",
+    "category": "Science & Technology",
+    "summary": "Reflections on creativity, research and doing significant technical work.",
+    "coverUrl": "",
+    "totalCopies": 2,
+    "availableCopies": 2
+  },
+  {
+    "id": 5,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "category": "Romance",
+    "summary": "Elizabeth Bennet navigates family expectations, first impressions and love in this classic novel.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg",
+    "totalCopies": 5,
+    "availableCopies": 4
+  },
+  {
+    "id": 6,
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "category": "Romance",
+    "summary": "An independent young woman seeks belonging, purpose and affection.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780141441146-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  },
+  {
+    "id": 7,
+    "title": "A Walk to Remember",
+    "author": "Nicholas Sparks",
+    "category": "Romance",
+    "summary": "A touching love story between two teenagers from different worlds whose unexpected relationship changes their lives forever.",
+    "coverUrl": "https://covers.openlibrary.org/b/id/286071-L.jpg",
+    "totalCopies": 3,
+    "availableCopies": 1
+},
+  {
+    "id": 8,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "Classic Literature",
+    "summary": "A portrait of ambition, wealth and longing in the Jazz Age.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780743273565-M.jpg",
+    "totalCopies": 4,
+    "availableCopies": 3
+  },
+  {
+    "id": 9,
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Science Fiction",
+    "summary": "A landmark dystopian novel about surveillance, language and power.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg",
+    "totalCopies": 4,
+    "availableCopies": 2
+  },
+  {
+    "id": 10,
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "category": "Fantasy",
+    "summary": "Bilbo Baggins is drawn into an unexpected journey full of danger and discovery.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780547928227-M.jpg",
+    "totalCopies": 4,
+    "availableCopies": 4
+  },
+  {
+    "id": 11,
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "category": "Fantasy",
+    "summary": "A young boy discovers a hidden world of magic and friendship.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780747532699-M.jpg",
+    "totalCopies": 5,
+    "availableCopies": 3
+  },
+  {
+    "id": 12,
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "category": "Mystery & Thriller",
+    "summary": "Ten strangers are invited to an isolated island, where a mystery unfolds.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780062073488-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  },
+  {
+    "id": 13,
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "category": "Mystery & Thriller",
+    "summary": "A psychological mystery centred on a painter who has stopped speaking.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781250301697-M.jpg",
+    "totalCopies": 2,
+    "availableCopies": 1
+  },
+  {
+    "id": 14,
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "category": "Contemporary Fiction",
+    "summary": "A moving novel about friendship, memory and the possibility of redemption.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781594631931-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  },
+  {
+    "id": 15,
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Classic Literature",
+    "summary": "A poetic tale about friendship, imagination and seeing what matters.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780156012195-M.jpg",
+    "totalCopies": 4,
+    "availableCopies": 4
+  },
+  {
+    "id": 16,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Personal Development",
+    "summary": "A practical framework for understanding how small habits shape everyday life.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  },
+  {
+    "id": 17,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Psychology",
+    "summary": "An exploration of two modes of thought and how they shape decisions.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780374533557-M.jpg",
+    "totalCopies": 2,
+    "availableCopies": 1
+  },
+  {
+    "id": 18,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "category": "Science & Technology",
+    "summary": "An accessible introduction to major questions about the universe and cosmology.",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780553380163-M.jpg",
+    "totalCopies": 3,
+    "availableCopies": 2
+  }
+]

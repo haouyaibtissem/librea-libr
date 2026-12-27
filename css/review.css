@@ -1,0 +1,454 @@
+.review-book-section {
+    padding: 90px 20px 100px;
+    margin-top: 80px;
+    text-align: center;
+    background: radial-gradient(ellipse at center, #fffaf0, #f1e4d2);
+    overflow: hidden;
+}
+
+.review-intro {
+    margin-bottom: 55px;
+}
+
+.review-intro > span {
+    color: #a17b58;
+    font-size: 10px;
+    letter-spacing: 5px;
+    font-weight: 700;
+}
+
+.review-intro h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #38271d;
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0 8px;
+}
+
+.review-intro p {
+    color: #947e6c;
+    font-size: 14px;
+}
+
+.book-scene {
+    width: 100%;
+    min-height: 410px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1800px;
+}
+
+.review-book {
+    position: relative;
+    width: min(650px, 90vw);
+    height: 390px;
+    transform-style: preserve-3d;
+    filter: drop-shadow(0 25px 25px rgba(49, 30, 18, 0.2));
+}
+
+
+.book-pages {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    overflow: hidden;
+    visibility: hidden;
+    opacity: 0;
+    background: #fffdf7;
+    border-radius: 5px;
+    box-shadow: 0 8px 0 #e6d8c3;
+    transition: opacity 0.5s ease, visibility 0s linear 1.5s;
+}
+
+.book-inside-left,
+.book-inside-right {
+    width: 50%;
+    height: 100%;
+    flex: 0 0 50%;
+    padding: 30px;
+    background: #fffdf7;
+    background-image: none;
+}
+
+.book-inside-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #e5d9c9;
+}
+
+.inside-decoration {
+    font-size: 38px;
+    color: #a87d4f;
+    margin-bottom: 20px;
+}
+
+.book-inside-left p {
+    max-width: 250px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 32px;
+    line-height: 1.4;
+    text-align: center;
+    color: #624633;
+}
+
+.inside-line {
+    width: 55px;
+    height: 1px;
+    background: #a87d4f;
+    margin: 25px 0;
+}
+
+.book-inside-left small {
+    color: #aa937c;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+.book-inside-right {
+    display: flex;
+    align-items: center;
+}
+
+.book-inside-right form {
+    width: 100%;
+    text-align: left;
+}
+
+.page-heading > span {
+    color: #a17b58;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.page-heading h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 29px;
+    color: #493224;
+    margin: 7px 0;
+}
+
+.page-heading p {
+    color: #927d6d;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.book-rating,
+.book-comment {
+    margin-bottom: 15px;
+}
+
+.book-rating > label,
+.book-comment > label {
+    display: block;
+    color: #624633;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.book-stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.book-stars input {
+    display: none;
+}
+
+.book-stars label {
+    font-size: 28px;
+    color: #d9cbb8;
+    cursor: pointer;
+    transition: transform 0.25s, color 0.25s;
+}
+
+.book-stars label:hover,
+.book-stars label:hover ~ label,
+.book-stars input:checked ~ label {
+    color: #c08b45;
+}
+
+.book-stars label:hover {
+    transform: scale(1.2) rotate(-8deg);
+}
+
+.book-comment textarea {
+    width: 100%;
+    min-height: 85px;
+    padding: 10px;
+    resize: none;
+    border: 1px solid #d9c9b5;
+    border-radius: 3px;
+    background: #fff;
+    color: #493224;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.book-comment textarea:focus {
+    border-color: #956544;
+    box-shadow: 0 0 0 3px rgba(149, 101, 68, 0.1);
+}
+
+.book-submit {
+    width: 100%;
+    padding: 11px;
+    border: 0;
+    background: #65432e;
+    color: #fff8ec;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.book-submit:hover {
+    background: #8a6142;
+    transform: translateY(-2px);
+}
+
+.book-submit span {
+    margin-left: 8px;
+    font-size: 15px;
+}
+
+.book-cover {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transform-origin: left center;
+    transform: rotateY(0deg);
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    background: linear-gradient(115deg, #3c2419, #754b31 45%, #50301f);
+    border: 2px solid #9c7650;
+    border-radius: 4px 7px 7px 4px;
+    box-shadow: inset 5px 0 10px rgba(255,255,255,0.08);
+    transition: transform 1.5s cubic-bezier(.2,.75,.25,1);
+}
+
+.book-cover::before {
+    content: "";
+    position: absolute;
+    inset: 13px;
+    border: 1px solid rgba(226,192,143,0.65);
+    pointer-events: none;
+}
+
+.cover-spine {
+    position: absolute;
+    left: 12px;
+    top: 0;
+    bottom: 0;
+    width: 13px;
+    background: linear-gradient(90deg, #3a2116, #966b45, #4a2b1b);
+    border-right: 1px solid rgba(255,222,173,0.3);
+}
+
+.cover-content {
+    position: absolute;
+    inset: 30px 20px 20px 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #f3dfbd;
+}
+
+.cover-top {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #d8b98d;
+}
+
+.cover-ornament {
+    font-size: 42px;
+    margin: 22px 0 12px;
+    color: #e0bd8a;
+}
+
+.cover-content h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #fff0d7;
+}
+
+.cover-divider {
+    width: 55px;
+    height: 1px;
+    background: #c59a68;
+    margin: 20px 0;
+}
+
+.cover-content p {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 17px;
+    font-style: italic;
+    color: #dfc5a2;
+}
+
+.cover-bottom {
+    position: absolute;
+    bottom: 0;
+    font-size: 8px;
+    letter-spacing: 3px;
+    color: #d5b58b;
+    animation: bookPulse 2s infinite;
+}
+.review-book input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#openReviewBook:checked ~ .book-pages {
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 0.5s ease 0.5s, visibility 0s;
+}
+
+#openReviewBook:checked ~ .book-cover {
+    transform: rotateY(-180deg);
+    pointer-events: none;
+}
+
+#openReviewBook:not(:checked) ~ .book-cover {
+    animation: bookFloat 3s ease-in-out infinite;
+}
+.book-instruction {
+    margin-top: 35px;
+    color: #957b64;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.book-instruction span {
+    color: #a87d4f;
+}
+.admin-review-box {
+    max-width: 650px;
+    margin-left: auto;
+    padding: 25px;
+    background: #fff;
+    color: #15100c;
+    border-radius: 12px;
+}
+
+.admin-review-box h2,
+.review-item h3 {
+    color: #231a13;
+}
+
+.review-item {
+    padding: 15px;
+    margin-top: 15px;
+    border-bottom: 1px solid #46372a;
+}
+
+.review-stars {
+    color: #46372a;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.review-item small {
+    color: #46372a;
+}
+@keyframes bookFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -8px;
+    }
+}
+
+@keyframes bookPulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+}
+@media (max-width: 650px) {
+    .review-book-section {
+        padding: 65px 12px;
+    }
+
+    .book-scene {
+        min-height: 340px;
+    }
+
+    .review-book {
+        width: 92vw;
+        height: 330px;
+    }
+
+    .book-inside-left {
+        display: none;
+    }
+
+    .book-inside-right {
+        width: 100%;
+        flex-basis: 100%;
+        padding: 15px;
+    }
+
+    .book-cover {
+        width: 100%;
+    }
+
+    .page-heading h3 {
+        font-size: 24px;
+    }
+
+    .book-stars label {
+        font-size: 25px;
+    }
+
+    .book-comment textarea {
+        min-height: 70px;
+    }
+}
+.review-success-message {
+    margin: 14px 0 0;
+    padding: 10px 13px;
+    border-radius: 8px;
+    background: #edf5e9;
+    color: #456b43;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
+.book-stars {
+    flex-direction: row;
+    justify-content: flex-start;
+    direction: ltr;
+}
+.book-stars label {
+    color: #d9cbb8;
+}
+.book-stars label.is-selected {
+    color: #c08b45;
+}
+.book-stars input:checked + label {
+    color: #c08b45;
+}
